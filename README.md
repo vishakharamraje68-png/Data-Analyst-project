@@ -9,7 +9,7 @@
 # A MySQL-based project to manage doctors, patients, appointments, and daily doctor schedules
 
 
-# Project	Main                        Purpose	                           Important MySQL concepts
+# Project	Main----                    Purpose----	                           Important MySQL concepts
 # Retail Store	          Manage retail inventory and sales	           Trigger, JOIN, WHERE
 # Eco-Stream	            Manage wholesale distribution	               Trigger, JOIN, GROUP BY, AVG
 # Freelance Service	      Manage freelance projects and payments	     JOIN, GROUP BY, SUM, COALESCE
