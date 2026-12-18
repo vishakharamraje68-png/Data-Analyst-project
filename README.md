@@ -10,7 +10,7 @@
 
 
 # Project	Main----                    Purpose----	                           Important MySQL concepts
-# Retail Store	          Manage retail inventory and sales	           Trigger, JOIN, WHERE
-# Eco-Stream	            Manage wholesale distribution	               Trigger, JOIN, GROUP BY, AVG
-# Freelance Service	      Manage freelance projects and payments	     JOIN, GROUP BY, SUM, COALESCE
-# Healthcare	            Manage doctor and patient appointments	     JOIN, Foreign Key, UNIQUE, ENUM
+# Retail Store---	          Manage retail inventory and sales---	           Trigger, JOIN, WHERE
+# Eco-Stream	---            Manage wholesale distribution---	               Trigger, JOIN, GROUP BY, AVG
+# Freelance Service---	      Manage freelance projects and payments---	     JOIN, GROUP BY, SUM, COALESCE
+# Healthcare	---            Manage doctor and patient appointments	---     JOIN, Foreign Key, UNIQUE, ENUM
